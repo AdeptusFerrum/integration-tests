@@ -1,0 +1,7 @@
+package com.example.integrationtesting.orders.order.application;
+
+import java.util.UUID;
+
+public interface UserDirectory {
+    UserSummary getById(UUID id);
+}
